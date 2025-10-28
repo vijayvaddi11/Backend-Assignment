@@ -137,9 +137,4 @@ as High, Medium, or Low and explain in 1–2 sentences.
   Low → 10
 **Final Score = Rule Score + AI Points**
 ```
----
-
-## Deployment
-This backend is deployed on Render:
-https://lead-scoring-backend-nhh6.onrender.com
 
